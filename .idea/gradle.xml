@@ -10,12 +10,11 @@
         <option name="modules">
           <set>
             <option value="$PROJECT_DIR$" />
+            <option value="$PROJECT_DIR$/admin-service" />
+            <option value="$PROJECT_DIR$/buyer-service" />
             <option value="$PROJECT_DIR$/eureka-server" />
             <option value="$PROJECT_DIR$/gateway-service" />
-            <option value="$PROJECT_DIR$/menu-service" />
-            <option value="$PROJECT_DIR$/order-service" />
-            <option value="$PROJECT_DIR$/payment-service" />
-            <option value="$PROJECT_DIR$/stock-service" />
+            <option value="$PROJECT_DIR$/seller-service" />
           </set>
         </option>
       </GradleProjectSettings>
